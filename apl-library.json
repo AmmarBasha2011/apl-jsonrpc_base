@@ -1,0 +1,20 @@
+{
+  "name": "jsonrpc_base",
+  "package": "jsonrpc-base",
+  "version": "1.0.0",
+  "title": "مكتبة jsonrpc_base للغة APL",
+  "description": "مكتبة jsonrpc_base للغة APL. كلمات عربية للغة APL تلف حزمة jsonrpc_base.",
+  "entry": "jsonrpc_base_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jsonrpc-base"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jsonrpc_base"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jsonrpc_base"
+}
